@@ -1,0 +1,20 @@
+{
+  "name": "test-gateway",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@apollo/gateway": "^2.12.1",
+    "@apollo/server": "^5.2.0",
+    "graphql": "^16.12.0",
+    "ts-node": "^10.9.2"
+  }
+}
